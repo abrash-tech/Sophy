@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sophy's Collection - Embody Your Glow</title>
+<style>
+  :root { --gold: #D4AF37; --bg: #fffdf8; --dark: #4a3c1a; }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
+  body { background: var(--bg); color: #333; }
+  
+  nav { background: white; padding: 15px 20px; display: flex; justify-content: space-between; position: sticky; top: 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+  nav h2 { color: var(--dark); }
+  nav a { text-decoration: none; color: var(--dark); font-weight: bold; margin-left: 15px; }
+  
+  .hero { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1200') center/cover; color: white; text-align: center; padding: 80px 20px; }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+  .hero p { font-size: 1.2rem; margin-bottom: 20px; }
+  .btn { background: var(--gold); color: white; padding: 14px 28px; border-radius: 50px; text-decoration: none; font-weight: bold; display: inline-block; }
+  .btn:hover { background: #b8941f; }
+  .btn-whatsapp { background: #25D366; }
+  
+  section { padding: 60px 20px; max-width: 900px; margin: auto; }
+  .section-title { text-align: center; font-size: 2rem; color: var(--dark); margin-bottom: 30px; }
+  
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+  .card { background: white; border-radius: 12px; padding: 15px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); text-align: center; }
+  .card img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
+  .price { color: var(--gold); font-weight: bold; font-size: 1.1rem; margin: 8px 0; }
+  
+  .about { background: #F7E7CE; border-radius: 15px; padding: 40px 20px; text-align: center; }
+  .testimonials { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+  .testimonial { background: white; padding: 20px; border-radius: 10px; font-style: italic; }
+  
+  footer { background: var(--dark); color: white; text-align: center; padding: 30px 20px; }
+  @media(max-width:600px){ .testimonials { grid-template-columns: 1fr; } .hero h1{font-size:1.8rem;} }
+</style>
+</head>
+<body>
+
+<nav>
+  <h2>Sophy's Collection</h2>
+  <div>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Embody Your Glow ✨</h1>
+  <p>Luxury Jewelry Handcrafted for the Modern Queen</p>
+  <a href="#shop" class="btn">Shop Now</a>
+  <a href="https://wa.me/2349035679548" class="btn btn-whatsapp">Chat on WhatsApp</a>
+</section>
+
+<section id="shop">
+  <h2 class="section-title">Best Sellers</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400" alt="Necklace">
+      <h3>Gold Chain Necklace</h3>
+      <p class="price">₦25,000</p>
+      <a href="https://wa.me/2349035679548?text=Hi, I want to order Gold Chain Necklace" class="btn">Order Now</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?w=400" alt="Earrings">
+      <h3>Diamond Stud Earrings</h3>
+      <p class="price">₦12,000</p>
+      <a href="https://wa.me/2349035679548?text=Hi, I want to order Diamond Stud Earrings" class="btn">Order Now</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=400" alt="Bracelet">
+      <h3>Luxury Bracelet</h3>
+      <p class="price">₦18,000</p>
+      <a href="https://wa.me/2349035679548?text=Hi, I want to order Luxury Bracelet" class="btn">Order Now</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400" alt="Ring">
+      <h3>Statement Ring</h3>
+      <p class="price">₦15,000</p>
+      <a href="https://wa.me/2349035679548?text=Hi, I want to order Statement Ring" class="btn">Order Now</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2 class="section-title">Why Choose Us?</h2>
+  <p style="max-width:600px; margin:auto; font-size:1.1rem;">
+    At Sophy's Collection, we believe jewelry isn't just an accessory. It's how you <b>Embody Your Glow</b>. 
+    Every piece is crafted with premium materials, designed to make you feel confident, elegant, and timeless.
+    <br><br>Fast delivery. Nationwide shipping available.
+  </p>
+</section>
+
+<section id="reviews">
+  <h2 class="section-title">What Our Customers Say</h2>
+  <div class="testimonials">
+    <div class="testimonial">"The quality is amazing! I get compliments every time I wear my necklace. - Aisha K."</div>
+    <div class="testimonial">"Fast delivery and beautiful packaging. Sophy's Collection is my go-to brand. - Temi O."</div>
+  </div>
+</section>
+
+<section id="contact" style="text-align:center;">
+  <h2 class="section-title">Ready to Order?</h2>
+  <p>DM us on WhatsApp for custom orders and bulk deals</p>
+  <a href="https://wa.me/2349035679548" class="btn btn-whatsapp" style="margin-top:15px;">💬 Message Us on WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Sophy's Collection. Embody Your Glow.</p>
+  <p>Instagram: @sophyscollection</p>
+</footer>
+
+</body>
+</html>
